@@ -2,8 +2,7 @@ function BeforeAfterSection({ beforeImage, afterImage }) {
   return (
     <section className="before-after-section">
       <div className="container">
-        <h2 className="section-title">Rezultatele vorbesc de la sine</h2>
-        <div className="before-after-grid">
+          <div className="before-after-grid">
           <figure className="compare-card">
             <span className="compare-label">Înainte</span>
             {beforeImage ? (

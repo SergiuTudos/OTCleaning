@@ -29,7 +29,6 @@ function App() {
       <Navbar />
       <main>
         <HeroSection heroImage={heroImage} />
-        <FeaturesSection />
         <BeforeAfterSection beforeImage={beforeImage} afterImage={afterImage} />
       </main>
       <FooterSection />
