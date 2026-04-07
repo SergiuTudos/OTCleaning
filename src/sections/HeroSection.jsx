@@ -15,19 +15,6 @@ function HeroSection({ heroImage, scrubberImage }) {
           </p>
           <CallButton className="hero-cta">Sună pentru ofertă rapidă</CallButton>
         </div>
-
-        <div className="hero-media">
-          {scrubberImage ? (
-            <img
-              src={scrubberImage}
-              alt="Mașină de curățat pardoseli folosită în parcări"
-              loading="eager"
-              decoding="async"
-            />
-          ) : (
-            <div className="image-placeholder">Adaugă imaginea scrubber în `src/assets`</div>
-          )}
-        </div>
       </div>
     </section>
   )

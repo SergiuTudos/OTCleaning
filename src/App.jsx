@@ -2,7 +2,6 @@ import Navbar from './components/Navbar'
 import HeroSection from './sections/HeroSection'
 import FeaturesSection from './sections/FeaturesSection'
 import BeforeAfterSection from './sections/BeforeAfterSection'
-import CTASection from './sections/CTASection'
 import FooterSection from './sections/FooterSection'
 import './App.css'
 
@@ -20,8 +19,7 @@ const imageEntries = Object.entries(imageModules).map(([path, url]) => ({
 const pickImage = (keywords) =>
   imageEntries.find((entry) => keywords.every((keyword) => entry.path.includes(keyword)))?.url
 
-const heroImage = pickImage(['garage']) ?? pickImage(['hero']) ?? null
-const scrubberImage = pickImage(['scrubber']) ?? pickImage(['machine']) ?? null
+const heroImage = imageModules['./assets/garage-hero.png'] ?? null
 const beforeImage = pickImage(['before']) ?? pickImage(['inainte']) ?? null
 const afterImage = pickImage(['after']) ?? pickImage(['dupa']) ?? null
 
@@ -30,10 +28,9 @@ function App() {
     <div id="top">
       <Navbar />
       <main>
-        <HeroSection heroImage={heroImage} scrubberImage={scrubberImage} />
+        <HeroSection heroImage={heroImage} />
         <FeaturesSection />
         <BeforeAfterSection beforeImage={beforeImage} afterImage={afterImage} />
-        <CTASection />
       </main>
       <FooterSection />
     </div>
