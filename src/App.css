@@ -44,14 +44,17 @@
 }
 
 .hero-section {
-  width: 100%;
+  padding: 1rem 0 2rem;
+}
+
+.hero-surface {
   background:
     linear-gradient(rgba(15, 15, 15, 0.75), rgba(15, 15, 15, 0.85)),
     radial-gradient(circle at top right, rgba(45, 108, 223, 0.5), transparent 45%),
     var(--color-black);
   background-size: cover;
   background-position: center;
-  padding: 5.5rem 0 4.5rem;
+  padding: 4.5rem 2rem 3.5rem;
 }
 
 .hero-grid {
@@ -151,6 +154,15 @@
   color: var(--color-white);
 }
 
+.feature-image {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
 .feature-card p {
   margin: 0;
   color: #d2d2d2;
@@ -209,6 +221,11 @@
   object-fit: cover;
 }
 
+.compare-label-right {
+  left: auto;
+  right: 0.7rem;
+}
+
 .cta-content {
   text-align: center;
   background: linear-gradient(120deg, rgba(45, 108, 223, 0.25), rgba(255, 208, 0, 0.16));
@@ -230,6 +247,14 @@
 
 .footer {
   background: var(--surface-dark);
+}
+
+.footer-cta-content {
+  text-align: center;
+  background: var(--surface-dark);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 2rem 1.2rem;
 }
 
 .footer-content {
@@ -258,7 +283,11 @@
   }
 
   .hero-section {
-    padding-top: 4.4rem;
+    padding-top: 0.8rem;
+  }
+
+  .hero-surface {
+    padding: 3rem 1.2rem 2.2rem;
   }
 
   .hero-media img,

@@ -2,7 +2,7 @@ function BeforeAfterSection({ beforeImage, afterImage }) {
   return (
     <section className="before-after-section">
       <div className="container">
-          <div className="before-after-grid">
+        <div className="before-after-grid">
           <figure className="compare-card">
             <span className="compare-label">Înainte</span>
             {beforeImage ? (
@@ -11,9 +11,8 @@ function BeforeAfterSection({ beforeImage, afterImage }) {
               <div className="image-placeholder">Adaugă o imagine „before” în `src/assets`</div>
             )}
           </figure>
-
           <figure className="compare-card">
-            <span className="compare-label">După</span>
+            <span className="compare-label compare-label-right">După</span>
             {afterImage ? (
               <img src={afterImage} alt="Parcare după curățare" loading="lazy" decoding="async" />
             ) : (
